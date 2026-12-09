@@ -1,9 +1,9 @@
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:16002B,35:5B1A75,70:DA3E91,100:FF9B54&height=230&section=header&text=Lakshya%20Saini&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=B.Tech%20CSE%20%7C%20Developer%20in%20Progress&descAlignY=58&descSize=16"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:101B35,100:00D9FF&height=220&section=header&text=Lakshya%20Saini&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=B.Tech%20CSE%20%7C%20Developer%20in%20Progress&descAlignY=58&descSize=16"
     width="100%"
-    alt="Synthwave profile banner"
+    alt="Lakshya Saini profile banner"
   />
 </div>
 
@@ -71,28 +71,27 @@
 
 
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=lakshyasainiprimary-netizen&show_icons=true&bg_color=16002B&title_color=FF70C5&text_color=E8DDF5&icon_color=FF9B54&border_color=8A3FA0&hide_border=false&count_private=true"
+  <img height="165"
+    src="https://github-readme-stats.vercel.app/api?username=lakshyasainiprimary-netizen&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
   />
 
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshyasainiprimary-netizen&layout=compact&bg_color=16002B&title_color=FF70C5&text_color=E8DDF5&border_color=8A3FA0&hide_border=false"
+  <img height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshyasainiprimary-netizen&layout=compact&theme=tokyonight&hide_border=true"
   />
 
-  <img
-    width="70%"
-    src="https://streak-stats.demolab.com?user=lakshyasainiprimary-netizen&background=16002B&ring=FF70C5&fire=FF9B54&currStreakLabel=FF70C5&sideLabels=FF70C5&currStreakNum=FFFFFF&sideNums=E8DDF5&dates=B99ACB&border=8A3FA0"
+  <img width="70%"
+    src="https://streak-stats.demolab.com?user=lakshyasainiprimary-netizen&theme=tokyonight&hide_border=true"
   />
 
 </div>
 
 ---
+
 
 
 
@@ -135,11 +134,12 @@
 
 
 
+
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9B54,35:DA3E91,70:5B1A75,100:16002B&height=140&section=footer"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:101B35,100:0B1020&height=140&section=footer"
     width="100%"
-    alt="Synthwave retro footer"
+    alt="Blue profile footer"
   />
 </div>
 

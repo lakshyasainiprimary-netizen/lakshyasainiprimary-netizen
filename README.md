@@ -96,27 +96,18 @@
 
 
 
-## 👾 Pac-Man Contribution Graph
+## 💓 My Contribution Pulse
 
 <div align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/lakshyasainiprimary-netizen/lakshyasainiprimary-netizen/output/pacman-contribution-graph-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/lakshyasainiprimary-netizen/lakshyasainiprimary-netizen/output/pacman-contribution-graph.svg"
-    />
-    <img
-      alt="Pac-Man contribution graph"
-      src="https://raw.githubusercontent.com/lakshyasainiprimary-netizen/lakshyasainiprimary-netizen/output/pacman-contribution-graph.svg"
-      width="100%"
-    />
-  </picture>
+  <img
+    src="https://github.pumbas.net/api/contributions/lakshyasainiprimary-netizen?colour=00D9FF&bgColour=0B1020&dotColour=00D9FF&days=365"
+    width="100%"
+    alt="GitHub contribution activity pulse"
+  />
 </div>
 
 ---
+
 
 
 ## 💭 Words I Live By

@@ -1,11 +1,12 @@
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,30:4B0082,65:FF00A8,100:00F5FF&height=230&section=header&text=Lakshya%20Saini&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=B.Tech%20CSE%20%7C%20Developer%20in%20Progress&descAlignY=58&descSize=16"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003B00,100:00FF41&height=230&section=header&text=Lakshya%20Saini&fontSize=52&fontColor=00FF41&fontAlignY=38&desc=B.Tech%20CSE%20%7C%20Developer%20in%20Progress&descAlignY=58&descSize=16"
     width="100%"
-    alt="Neon cyberpunk profile banner"
+    alt="Matrix hacker profile banner"
   />
 </div>
+
 
 
 <div align="center">
@@ -67,28 +68,30 @@
 
 
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
   <img
     height="165"
-    src="https://github-stats-extended.vercel.app/api?username=lakshyasainiprimary-netizen&show_icons=true&theme=midnight-purple&bg_color=090014&title_color=FF00A8&text_color=E6E6FA&icon_color=00F5FF&border_color=8A2BE2&hide_border=false&count_private=true"
+    src="https://github-readme-stats.vercel.app/api?username=lakshyasainiprimary-netizen&show_icons=true&bg_color=000000&title_color=00FF41&text_color=00FF41&icon_color=00FF41&border_color=008F11&hide_border=false&count_private=true"
   />
 
   <img
     height="165"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=lakshyasainiprimary-netizen&layout=compact&theme=midnight-purple&bg_color=090014&title_color=FF00A8&text_color=E6E6FA&border_color=8A2BE2&hide_border=false"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshyasainiprimary-netizen&layout=compact&bg_color=000000&title_color=00FF41&text_color=00FF41&border_color=008F11&hide_border=false"
   />
 
   <img
     width="70%"
-    src="https://streak-stats.demolab.com?user=lakshyasainiprimary-netizen&background=090014&ring=FF00A8&fire=00F5FF&currStreakLabel=FF00A8&sideLabels=00F5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9B8AA8&border=8A2BE2"
+    src="https://streak-stats.demolab.com?user=lakshyasainiprimary-netizen&background=000000&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&currStreakNum=00FF41&sideNums=00FF41&dates=008F11&border=008F11"
   />
 
 </div>
 
 ---
+
 
 
 ## 👾 Pac-Man Contribution Graph
@@ -130,8 +133,9 @@
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,35:FF00A8,70:4B0082,100:090014&height=140&section=footer"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:003B00,100:000000&height=140&section=footer"
     width="100%"
-    alt="Neon cyberpunk footer"
+    alt="Matrix hacker footer"
   />
 </div>
+>

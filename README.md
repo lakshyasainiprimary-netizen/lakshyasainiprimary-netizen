@@ -66,18 +66,19 @@
 
 
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
   <img
     height="165"
-    src="https://github-readme-stats.vercel.app/api?username=lakshyasainiprimary-netizen&show_icons=true&theme=midnight-purple&bg_color=090014&title_color=FF00A8&text_color=E6E6FA&icon_color=00F5FF&border_color=8A2BE2&hide_border=false&count_private=true"
+    src="https://github-stats-extended.vercel.app/api?username=lakshyasainiprimary-netizen&show_icons=true&theme=midnight-purple&bg_color=090014&title_color=FF00A8&text_color=E6E6FA&icon_color=00F5FF&border_color=8A2BE2&hide_border=false&count_private=true"
   />
 
   <img
     height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshyasainiprimary-netizen&layout=compact&theme=midnight-purple&bg_color=090014&title_color=FF00A8&text_color=E6E6FA&border_color=8A2BE2&hide_border=false"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=lakshyasainiprimary-netizen&layout=compact&theme=midnight-purple&bg_color=090014&title_color=FF00A8&text_color=E6E6FA&border_color=8A2BE2&hide_border=false"
   />
 
   <img
@@ -88,6 +89,7 @@
 </div>
 
 ---
+
 
 ## 👾 Pac-Man Contribution Graph
 

@@ -65,21 +65,30 @@
 ---
 
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=lakshyasainiprimary-netizen&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api?username=lakshyasainiprimary-netizen&show_icons=true&theme=midnight-purple&bg_color=090014&title_color=FF00A8&text_color=E6E6FA&icon_color=00F5FF&border_color=8A2BE2&hide_border=false&count_private=true"
+  />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshyasainiprimary-netizen&layout=compact&theme=tokyonight&hide_border=true" />
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshyasainiprimary-netizen&layout=compact&theme=midnight-purple&bg_color=090014&title_color=FF00A8&text_color=E6E6FA&border_color=8A2BE2&hide_border=false"
+  />
 
-<img width="70%" src="https://streak-stats.demolab.com?user=lakshyasainiprimary-netizen&theme=tokyonight&hide_border=true" />
+  <img
+    width="70%"
+    src="https://streak-stats.demolab.com?user=lakshyasainiprimary-netizen&background=090014&ring=FF00A8&fire=00F5FF&currStreakLabel=FF00A8&sideLabels=00F5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9B8AA8&border=8A2BE2"
+  />
 
 </div>
 
 ---
 
----
 ## 👾 Pac-Man Contribution Graph
 
 <div align="center">

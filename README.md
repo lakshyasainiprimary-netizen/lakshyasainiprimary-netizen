@@ -1,11 +1,12 @@
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003B00,100:00FF41&height=230&section=header&text=Lakshya%20Saini&fontSize=52&fontColor=00FF41&fontAlignY=38&desc=B.Tech%20CSE%20%7C%20Developer%20in%20Progress&descAlignY=58&descSize=16"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:16002B,35:5B1A75,70:DA3E91,100:FF9B54&height=230&section=header&text=Lakshya%20Saini&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=B.Tech%20CSE%20%7C%20Developer%20in%20Progress&descAlignY=58&descSize=16"
     width="100%"
-    alt="Matrix hacker profile banner"
+    alt="Synthwave profile banner"
   />
 </div>
+
 
 
 
@@ -69,28 +70,30 @@
 
 
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
   <img
     height="165"
-    src="https://github-readme-stats.vercel.app/api?username=lakshyasainiprimary-netizen&show_icons=true&bg_color=000000&title_color=00FF41&text_color=00FF41&icon_color=00FF41&border_color=008F11&hide_border=false&count_private=true"
+    src="https://github-readme-stats.vercel.app/api?username=lakshyasainiprimary-netizen&show_icons=true&bg_color=16002B&title_color=FF70C5&text_color=E8DDF5&icon_color=FF9B54&border_color=8A3FA0&hide_border=false&count_private=true"
   />
 
   <img
     height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshyasainiprimary-netizen&layout=compact&bg_color=000000&title_color=00FF41&text_color=00FF41&border_color=008F11&hide_border=false"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshyasainiprimary-netizen&layout=compact&bg_color=16002B&title_color=FF70C5&text_color=E8DDF5&border_color=8A3FA0&hide_border=false"
   />
 
   <img
     width="70%"
-    src="https://streak-stats.demolab.com?user=lakshyasainiprimary-netizen&background=000000&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&currStreakNum=00FF41&sideNums=00FF41&dates=008F11&border=008F11"
+    src="https://streak-stats.demolab.com?user=lakshyasainiprimary-netizen&background=16002B&ring=FF70C5&fire=FF9B54&currStreakLabel=FF70C5&sideLabels=FF70C5&currStreakNum=FFFFFF&sideNums=E8DDF5&dates=B99ACB&border=8A3FA0"
   />
 
 </div>
 
 ---
+
 
 
 
@@ -131,11 +134,12 @@
 
 
 
+
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:003B00,100:000000&height=140&section=footer"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9B54,35:DA3E91,70:5B1A75,100:16002B&height=140&section=footer"
     width="100%"
-    alt="Matrix hacker footer"
+    alt="Synthwave retro footer"
   />
 </div>
->
+

@@ -1,11 +1,12 @@
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:101B35,100:00D9FF&height=220&section=header&text=Lakshya%20Saini&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=B.Tech%20CSE%20%7C%20Developer%20in%20Progress&descAlignY=58&descSize=16"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,30:4B0082,65:FF00A8,100:00F5FF&height=230&section=header&text=Lakshya%20Saini&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=B.Tech%20CSE%20%7C%20Developer%20in%20Progress&descAlignY=58&descSize=16"
     width="100%"
-    alt="Lakshya Saini profile banner"
+    alt="Neon cyberpunk profile banner"
   />
 </div>
+
 
 <div align="center">
 
@@ -116,12 +117,10 @@
 
 
 
-
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:0B1020&height=120&section=footer"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,35:FF00A8,70:4B0082,100:090014&height=140&section=footer"
     width="100%"
-    alt="Footer wave"
+    alt="Neon cyberpunk footer"
   />
 </div>
-

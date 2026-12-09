@@ -96,17 +96,18 @@
 
 
 
-## 💓 My Contribution Pulse
+## 💓 Contribution Monitor
 
 <div align="center">
   <img
-    src="https://github.pumbas.net/api/contributions/lakshyasainiprimary-netizen?colour=00D9FF&bgColour=0B1020&dotColour=00D9FF&days=365"
+    src="https://raw.githubusercontent.com/lakshyasainiprimary-netizen/lakshyasainiprimary-netizen/main/contribution-pulse.svg"
     width="100%"
-    alt="GitHub contribution activity pulse"
+    alt="Animated GitHub contribution heartbeat monitor"
   />
 </div>
 
 ---
+
 
 
 
